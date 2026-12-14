@@ -1,0 +1,290 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_001",
+      "email": "admin@solderandsyntax.com",
+      "name": "Alex (Head Instructor)",
+      "passwordHash": "$2b$10$ECri2XVpi6oYhXPvQ8iiA.f7KvcYwtNuY0/L6qIgFVWo8lQJGDg0i",
+      "role": "ADMIN",
+      "createdAt": "2026-11-07T17:00:56.760Z",
+      "phone": "+995 599 00 11 22",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80"
+    },
+    {
+      "id": "usr_student_001",
+      "email": "student@solderandsyntax.com",
+      "name": "Giorgi Maisuradze",
+      "passwordHash": "$2b$10$f819dzmpZ6lSfInLyOU7P.cDJE6FSgUChIapfA2mfQkjeobcR.1Ei",
+      "role": "STUDENT",
+      "createdAt": "2026-11-22T17:00:56.760Z",
+      "phone": "+995 555 12 34 56",
+      "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=300&q=80"
+    }
+  ],
+  "admins": [
+    {
+      "id": "adm_001",
+      "userId": "usr_admin_001",
+      "department": "Curriculum & Management",
+      "permissions": [
+        "CREATE_COURSE",
+        "EDIT_COURSE",
+        "DELETE_COURSE",
+        "APPROVE_PAYMENTS",
+        "MANAGE_USERS"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs_python_001",
+      "titleEn": "Python From Scratch to Pro",
+      "titleKa": "პითონი ნულიდან პროფესიონალამდე",
+      "descriptionEn": "Master Python programming, algorithms, automation, web scraping, and backend API development with Django and FastAPI. Complete real-world projects and earn your certificate.",
+      "descriptionKa": "შეისწავლე პითონის დაპროგრამება, ალგორითმები, ავტომატიზაცია, web scraping-ი და ბექენდ API დეველოპმენტი Django და FastAPI-თი. შეასრულე რეალური პროექტები და აიღე სერტიფიკატი.",
+      "status": "AVAILABLE",
+      "priceGel": 80,
+      "durationEn": "3 Months (Intensive)",
+      "durationKa": "3 თვე (ინტენსიური)",
+      "lessonsCount": 25,
+      "projectsCount": 12,
+      "category": "Backend & Data",
+      "instructorName": "Dr. Giorgi Beridze",
+      "instructorRoleEn": "Senior Python Engineer & Tech Lead",
+      "instructorRoleKa": "უფროსი პითონ ინჟინერი და ტექ-ლიდი",
+      "createdAt": "2026-10-08T17:00:56.760Z",
+      "curriculum": [
+        {
+          "titleEn": "Module 1: Syntax, Variables & Control Flow",
+          "titleKa": "მოდული 1: სინტაქსი, ცვლადები და კონტროლი",
+          "topicsEn": [
+            "Python Setup & IDLE/VSCode",
+            "Variables, Data Types & Memory",
+            "Conditional Statements (if/elif/else)",
+            "Loops (for & while loops)",
+            "Functions & Scope"
+          ],
+          "topicsKa": [
+            "პითონის ინსტალაცია & VSCode",
+            "ცვლადები, მონაცემთა ტიპები",
+            "პირობითი ოპერატორები",
+            "ციკლები (for და while)",
+            "ფუნქციები და ხილვადობის არე"
+          ],
+          "durationWeeks": 3
+        },
+        {
+          "titleEn": "Module 2: Data Structures & Algorithms",
+          "titleKa": "მოდული 2: მონაცემთა სტრუქტურები & ალგორითმები",
+          "topicsEn": [
+            "Lists, Tuples & Sets",
+            "Dictionaries & Hash Maps",
+            "List Comprehensions & Generators",
+            "File Handling & JSON parsing",
+            "Error Handling & Exceptions"
+          ],
+          "topicsKa": [
+            "სიები, ტაპლები და სეტები",
+            "ლექსიკონები & Hash Maps",
+            "List Comprehensions",
+            "ფაილებთან მუშაობა & JSON",
+            "შეცდომების მართვა & Exception-ები"
+          ],
+          "durationWeeks": 3
+        },
+        {
+          "titleEn": "Module 3: Object-Oriented Programming (OOP)",
+          "titleKa": "მოდული 3: ობიექტზე ორიენტირებული დაპროგრამება",
+          "topicsEn": [
+            "Classes, Objects & Constructors",
+            "Inheritance & Polymorphism",
+            "Encapsulation & Magic Methods",
+            "Design Patterns in Python",
+            "Unit Testing with pytest"
+          ],
+          "topicsKa": [
+            "კლასები, ობიექტები & კონსტრუქტორები",
+            "მემკვიდრეობითობა და პოლიმორფიზმი",
+            "ენკაფსულაცია & Magic მეთოდები",
+            "დიზაინ პატერნები პითონში",
+            "ტესტირება pytest-ით"
+          ],
+          "durationWeeks": 3
+        },
+        {
+          "titleEn": "Module 4: Web Automation & API Backend",
+          "titleKa": "მოდული 4: ვებ ავტომატიზაცია & API ბექენდი",
+          "topicsEn": [
+            "Web Scraping with BeautifulSoup & Playwright",
+            "RESTful APIs with FastAPI & Pydantic",
+            "SQL Database Connection (PostgreSQL/SQLite)",
+            "Authentication & JWT tokens",
+            "Final Capstone Project Defense"
+          ],
+          "topicsKa": [
+            "Web Scraping-ი BeautifulSoup & Playwright-ით",
+            "RESTful API-ები FastAPI-თი",
+            "SQL ბაზასთან კავშირი (PostgreSQL)",
+            "ავთენტიფიკაცია და JWT ტოკენები",
+            "ფინალური პროექტის დაცვა"
+          ],
+          "durationWeeks": 3
+        }
+      ]
+    },
+    {
+      "id": "crs_html_002",
+      "titleEn": "HTML5 & Modern CSS3 Architecture",
+      "titleKa": "HTML5 & თანამედროვე CSS3 არქიტექტურა",
+      "descriptionEn": "Learn responsive web design, Grid, Flexbox, Tailwind CSS, custom animations, and accessibility standards.",
+      "descriptionKa": "შეისწავლე რესპონსიული ვებ დიზაინი, Grid, Flexbox, Tailwind CSS, ანიმაციები და ხელმისაწვდომობის სტანდარტები.",
+      "status": "COMING_SOON",
+      "priceGel": 50,
+      "durationEn": "6 Weeks",
+      "durationKa": "6 კვირა",
+      "lessonsCount": 16,
+      "projectsCount": 8,
+      "category": "Frontend",
+      "instructorName": "Nino Kalandadze",
+      "instructorRoleEn": "Lead UI/UX & Frontend Architect",
+      "instructorRoleKa": "წამყვანი UI/UX და ფრონტენდ არქიტექტორი",
+      "createdAt": "2026-10-23T17:00:56.760Z",
+      "curriculum": []
+    },
+    {
+      "id": "crs_js_003",
+      "titleEn": "JavaScript & TypeScript Mastery",
+      "titleKa": "JavaScript & TypeScript ოსტატობა",
+      "descriptionEn": "Deep dive into ES6+, asynchronous programming, closures, DOM manipulation, and TypeScript type systems for modern React applications.",
+      "descriptionKa": "ღრმა შესწავლა ES6+, ასინქრონული დაპროგრამების, closure-ების, DOM-ის და TypeScript ტიპების თანამედროვე React აპებისთვის.",
+      "status": "COMING_SOON",
+      "priceGel": 70,
+      "durationEn": "2 Months",
+      "durationKa": "2 თვე",
+      "lessonsCount": 22,
+      "projectsCount": 10,
+      "category": "Fullstack Core",
+      "instructorName": "David Tsiklauri",
+      "instructorRoleEn": "Principal JavaScript Engineer",
+      "instructorRoleKa": "მთავარი JavaScript ინჟინერი",
+      "createdAt": "2026-11-07T17:00:56.760Z",
+      "curriculum": []
+    },
+    {
+      "id": "crs_ai_004",
+      "titleEn": "AI & Neural Networks Fundamentals",
+      "titleKa": "ხელოვნური ინტელექტი & ნეირონული ქსელები",
+      "descriptionEn": "Build AI apps using Python, PyTorch, LLMs, Vector Databases, and Google Gemini APIs. Understand transformers and fine-tuning.",
+      "descriptionKa": "ააგე AI აპლიკაციები Python-ით, PyTorch-ით, LLM-ებით და Google Gemini API-ებით. გაიგე ტრანსფორმერების მუშაობა.",
+      "status": "COMING_SOON",
+      "priceGel": 120,
+      "durationEn": "3 Months",
+      "durationKa": "3 თვე",
+      "lessonsCount": 28,
+      "projectsCount": 15,
+      "category": "AI & Machine Learning",
+      "instructorName": "Dr. Giorgi Beridze & Sarah Jenkins",
+      "instructorRoleEn": "AI Researchers & Deep Learning Engineers",
+      "instructorRoleKa": "AI მკვლევარები და Deep Learning ინჟინრები",
+      "createdAt": "2026-11-27T17:00:56.760Z",
+      "curriculum": []
+    }
+  ],
+  "purchases": [
+    {
+      "id": "pur_001",
+      "userId": "usr_student_001",
+      "courseId": "crs_python_001",
+      "status": "ACTIVE",
+      "enrolledAt": "2026-11-27T17:00:56.760Z",
+      "progressPercentage": 40,
+      "completedLessons": 10
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay_001",
+      "userId": "usr_student_001",
+      "courseId": "crs_python_001",
+      "amountGel": 80,
+      "method": "MANUAL_BANK_TRANSFER",
+      "status": "APPROVED",
+      "referenceNumber": "REF-GE29TB-89412",
+      "screenshotUrl": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=400&q=80",
+      "createdAt": "2026-11-26T17:00:56.760Z",
+      "approvedAt": "2026-11-27T17:00:56.760Z",
+      "approvedBy": "usr_admin_001"
+    }
+  ],
+  "assignments": [],
+  "homework": [
+    {
+      "id": "hw_001",
+      "userId": "usr_student_001",
+      "courseId": "crs_python_001",
+      "lessonTitle": "Module 1: Loops & Functions Automation Script",
+      "submissionUrl": "https://github.com/giorgi-m/python-module1-homework",
+      "notes": "Implemented Fibonacci generator and file cleaner script as required.",
+      "status": "GRADED",
+      "grade": 98,
+      "feedback": "Excellent work Giorgi! Clean code structure and great type hinting.",
+      "submittedAt": "2026-12-02T17:00:56.760Z"
+    },
+    {
+      "id": "hw_002",
+      "userId": "usr_student_001",
+      "courseId": "crs_python_001",
+      "lessonTitle": "Module 2: REST API Scraper with BeautifulSoup",
+      "submissionUrl": "https://github.com/giorgi-m/python-scraper-task",
+      "notes": "Scraped 500 items and saved to JSON cleanly.",
+      "status": "SUBMITTED",
+      "submittedAt": "2026-12-06T17:00:56.760Z"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert_sample_001",
+      "userId": "usr_student_001",
+      "courseId": "crs_python_001",
+      "certificateNumber": "SNS-PY-2026-8894",
+      "issueDate": "2026-12-07T17:00:56.760Z",
+      "pdfUrl": "https://solderandsyntax.com/verify/SNS-PY-2026-8894"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_001",
+      "name": "Lasha Tskhadadze",
+      "email": "lasha.dev@gmail.com",
+      "subject": "Inquiry about corporate training discounts",
+      "message": "Hello, we have a team of 6 junior QA engineers who want to take the Python From Scratch course. Do you offer B2B invoicing and team progress tracking?",
+      "status": "NEW",
+      "createdAt": "2026-12-05T17:00:56.760Z"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann_001",
+      "titleEn": "🚀 Welcome to Solder & Syntax Summer Batch!",
+      "titleKa": "🚀 მოგესალმებით Solder & Syntax-ის ზაფხულის ნაკადზე!",
+      "contentEn": "All Python lectures are now unlocked for active enrollments. Join our weekly live Q&A Discord channel every Thursday at 20:00!",
+      "contentKa": "პითონის ყველა ლექცია უკვე გახსნილია აქტიური სტუდენტებისთვის. შემოგვიერთდით კვირის Q&A Discord არხზე ყოველ ხუთშაბათს, 20:00 საათზე!",
+      "authorName": "Admin Portal",
+      "targetRole": "ALL",
+      "createdAt": "2026-12-04T17:00:56.760Z"
+    },
+    {
+      "id": "ann_002",
+      "titleEn": "💡 New Payment Screenshot Approval System",
+      "titleKa": "💡 გადახდის სქრინშოტის დადასტურების ახალი სისტემა",
+      "contentEn": "When paying via TBC Bank or Bank of Georgia bank transfer, simply upload your transaction screenshot or reference number. Our admin team verifies access within 15 minutes!",
+      "contentKa": "TBC ბანკით ან საქართველოს ბანკით გადახდისას, უბრალოდ ატვირთეთ ტრანზაქციის სქრინშოტი ან რეფერენს კოდი. ადმინისტრაცია წვდომას 15 წუთში გაგიაქტიურებთ!",
+      "authorName": "Admin Portal",
+      "targetRole": "ALL",
+      "createdAt": "2026-11-23T17:00:56.760Z"
+    }
+  ],
+  "sessions": [],
+  "waitlist": [],
+  "passwordResets": []
+}

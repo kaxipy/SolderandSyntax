@@ -1,0 +1,6 @@
+{
+  "name": "Solder & Syntax",
+  "description": "Bilingual educational platform for learning programming from scratch with interactive courses, student dashboard, payment verification, and admin portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

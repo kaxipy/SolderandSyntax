@@ -1,0 +1,96 @@
+{
+  "updatedAt": "2026-12-14T17:27:33.853Z",
+  "summary": {
+    "totalWebsiteRegisteredStudents": 1,
+    "totalCourseRegisteredStudents": 1,
+    "totalActiveCourseEnrollments": 1,
+    "totalPendingCourseRegistrations": 0
+  },
+  "websiteRegisteredStudents": [
+    {
+      "userId": "usr_student_001",
+      "name": "Giorgi Maisuradze",
+      "email": "student@solderandsyntax.com",
+      "phone": "+995 555 12 34 56",
+      "registeredOnWebsiteAt": "2026-11-22T17:00:56.760Z",
+      "isCourseRegistered": true,
+      "coursesCount": 1,
+      "courses": [
+        {
+          "courseId": "crs_python_001",
+          "courseTitle": "Python From Scratch to Pro",
+          "courseTitleKa": "პითონი ნულიდან პროფესიონალამდე",
+          "registrationStatus": "ACTIVE",
+          "registeredOnCourseAt": "2026-11-27T17:00:56.760Z",
+          "paymentMethod": "MANUAL_BANK_TRANSFER",
+          "amountGel": 80,
+          "progressPercentage": 40
+        }
+      ]
+    }
+  ],
+  "courseRegisteredStudents": [
+    {
+      "studentId": "usr_student_001",
+      "studentName": "Giorgi Maisuradze",
+      "studentEmail": "student@solderandsyntax.com",
+      "studentPhone": "+995 555 12 34 56",
+      "courseId": "crs_python_001",
+      "courseTitle": "Python From Scratch to Pro",
+      "courseTitleKa": "პითონი ნულიდან პროფესიონალამდე",
+      "status": "ACTIVE",
+      "registeredOnWebsiteAt": "2026-11-22T17:00:56.760Z",
+      "registeredOnCourseAt": "2026-11-27T17:00:56.760Z",
+      "paymentMethod": "MANUAL_BANK_TRANSFER",
+      "amountGel": 80,
+      "progressPercentage": 40
+    }
+  ],
+  "whoRegisteredOnWhichCourse": [
+    {
+      "courseId": "crs_python_001",
+      "courseTitle": "Python From Scratch to Pro",
+      "courseTitleKa": "პითონი ნულიდან პროფესიონალამდე",
+      "totalRegistered": 1,
+      "activeCount": 1,
+      "pendingCount": 0,
+      "students": [
+        {
+          "studentId": "usr_student_001",
+          "studentName": "Giorgi Maisuradze",
+          "studentEmail": "student@solderandsyntax.com",
+          "studentPhone": "+995 555 12 34 56",
+          "status": "ACTIVE",
+          "registeredOnCourseAt": "2026-11-27T17:00:56.760Z"
+        }
+      ]
+    },
+    {
+      "courseId": "crs_html_002",
+      "courseTitle": "HTML5 & Modern CSS3 Architecture",
+      "courseTitleKa": "HTML5 & თანამედროვე CSS3 არქიტექტურა",
+      "totalRegistered": 0,
+      "activeCount": 0,
+      "pendingCount": 0,
+      "students": []
+    },
+    {
+      "courseId": "crs_js_003",
+      "courseTitle": "JavaScript & TypeScript Mastery",
+      "courseTitleKa": "JavaScript & TypeScript ოსტატობა",
+      "totalRegistered": 0,
+      "activeCount": 0,
+      "pendingCount": 0,
+      "students": []
+    },
+    {
+      "courseId": "crs_ai_004",
+      "courseTitle": "AI & Neural Networks Fundamentals",
+      "courseTitleKa": "ხელოვნური ინტელექტი & ნეირონული ქსელები",
+      "totalRegistered": 0,
+      "activeCount": 0,
+      "pendingCount": 0,
+      "students": []
+    }
+  ]
+}
